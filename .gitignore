@@ -1,0 +1,76 @@
+# ──────────────────────────────────────────────
+# Unreal Engine 5 — C++ Project .gitignore
+# ──────────────────────────────────────────────
+
+# Build output
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Generated source
+*.generated.h
+*.gen.cpp
+
+# Compiled object files
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Rider / CLion
+.idea/
+cmake-build-*/
+*.iml
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+*.DS_Store
+__MACOSX/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Unreal crash reports and logs
+Crashes/
+*.dmp
+*.log
+*.oodle
+
+# Unreal shader cache
+ShaderCache/
+
+# Plugin binaries (generated on build)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Packaged builds
+dist/
+release/
+
+# Config overrides (keep DefaultEngine.ini, DefaultGame.ini etc — exclude user overrides)
+Saved/Config/
+
+# Steam AppID file (local dev only)
+steam_appid.txt
