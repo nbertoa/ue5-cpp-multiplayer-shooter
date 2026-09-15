@@ -89,4 +89,4 @@ This project was developed following the **Unreal Engine 5 C++ Multiplayer Shoot
 
 - **Course:** [Unreal Engine 5 C++ Multiplayer Shooter — Udemy](https://www.udemy.com/course/unreal-engine-5-cpp-multiplayer-shooter/)
 - **Demo:** [YouTube](https://www.youtube.com/watch?v=H35tU68dtyM)
-- **Portfolio:** [nbertoa.wordpress.com](https://nbertoa.wordpress.com)
+- **Portfolio:** [nbertoa.com](https://nbertoa.com/)
